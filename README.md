@@ -5,7 +5,6 @@
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 
 ### 🤖 AI & LLM
-![Qwen](https://img.shields.io/badge/Qwen-615EFF?style=for-the-badge)
 ![OpenRouter](https://img.shields.io/badge/OpenRouter-6467F2?style=for-the-badge)
 ![RAG](https://img.shields.io/badge/RAG-6C47FF?style=for-the-badge)
 ![Embeddings](https://img.shields.io/badge/Embeddings-00897B?style=for-the-badge)
