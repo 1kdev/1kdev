@@ -1,5 +1,12 @@
+## 👋 About Me
 
-# 🛠 TECH STACK
+I'm learning Python and exploring backend development, AI-powered applications, and automation.
+
+I enjoy building practical projects, experimenting with AI tools, and turning ideas into working solutions.
+
+Currently focused on Python, backend development, and AI integrations.
+
+## 🛠 TECH STACK
 
 ### 🐍 Programming Language
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
